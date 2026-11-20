@@ -21,6 +21,6 @@ dependencies {
 }
 
 tasks.test {
-    // The shared fixtures live at the repository root, next to ios/ and android/.
-    systemProperty("tamdid.repoRoot", rootProject.projectDir.parentFile.absolutePath)
+    // The fixtures shared with the iOS app live in shared/ at the repository root.
+    systemProperty("tamdid.repoRoot", rootProject.projectDir.absolutePath)
 }

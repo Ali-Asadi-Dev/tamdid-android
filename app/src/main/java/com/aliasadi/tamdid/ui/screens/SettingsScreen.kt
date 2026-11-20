@@ -190,7 +190,7 @@ fun SettingsScreen(viewModel: SettingsViewModel, contentPadding: PaddingValues) 
                     )
                 }
                 Text(stringResource(R.string.settings_source), style = MaterialTheme.typography.bodyMedium)
-                Text("github.com/Ali-Asadi-Dev/tamdid", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+                Text("github.com/Ali-Asadi-Dev/tamdid-android", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
                 Text(stringResource(R.string.settings_privacy), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }

@@ -57,8 +57,8 @@ android {
         buildConfig = true
     }
 
-    // The service catalog is shared with iOS.
-    sourceSets["main"].assets.srcDir("../../shared")
+    // The service catalog is shared with the iOS app (github.com/Ali-Asadi-Dev/tamdid).
+    sourceSets["main"].assets.srcDir("../shared/catalog")
 
     androidResources {
         generateLocaleConfig = true

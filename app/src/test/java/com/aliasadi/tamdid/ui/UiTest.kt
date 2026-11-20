@@ -42,7 +42,7 @@ import java.io.File
 class UiTest {
     @get:Rule val compose = createAndroidComposeRule<TestActivity>()
 
-    private val catalog by lazy { ServiceCatalog.fromJson(File("../../shared/catalog.json").readText()) }
+    private val catalog by lazy { ServiceCatalog.fromJson(File("../shared/catalog/catalog.json").readText()) }
 
     private fun launch(data: AppData): InMemoryTamdidRepository {
         val repository = InMemoryTamdidRepository(data)

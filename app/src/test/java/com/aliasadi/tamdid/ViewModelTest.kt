@@ -100,7 +100,7 @@ class ViewModelTest {
     @Test
     fun editValidatesAndCreates() = runTest {
         val repo = InMemoryTamdidRepository(SampleData.english())
-        val catalog = ServiceCatalog.fromJson(File(System.getProperty("user.dir"), "../../shared/catalog.json").readText())
+        val catalog = ServiceCatalog.fromJson(File(System.getProperty("user.dir"), "../shared/catalog/catalog.json").readText())
         val vm = EditViewModel(null, "spotify", repo, clock, catalog, AppLanguage.English)
         assertEquals("Spotify", vm.name)
         assertEquals(SubscriptionCategory.Music, vm.category)

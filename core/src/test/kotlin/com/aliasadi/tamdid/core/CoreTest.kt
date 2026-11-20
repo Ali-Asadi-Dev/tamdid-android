@@ -330,7 +330,7 @@ class StorageTest {
 
     @Test
     fun catalog() {
-        val catalog = ServiceCatalog.fromJson(File(SharedVectorTest.repoRoot, "shared/catalog.json").readText())
+        val catalog = ServiceCatalog.fromJson(File(SharedVectorTest.repoRoot, "shared/catalog/catalog.json").readText())
         assertTrue(catalog.services.size >= 30)
         assertEquals(listOf("netflix"), catalog.search("NETF").map { it.id })
         assertEquals(listOf("filimo"), catalog.search("فيليمو").map { it.id })

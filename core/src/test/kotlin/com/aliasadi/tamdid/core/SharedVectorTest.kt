@@ -18,7 +18,7 @@ import java.time.LocalDate
 /** Runs `shared/test-vectors/business-rules.json`, the same fixtures the iOS suite runs. */
 class SharedVectorTest {
     companion object {
-        val repoRoot = File(System.getProperty("tamdid.repoRoot") ?: "../..")
+        val repoRoot = File(System.getProperty("tamdid.repoRoot") ?: "..")
         val vectors: JsonObject by lazy {
             Json.parseToJsonElement(File(repoRoot, "shared/test-vectors/business-rules.json").readText()).jsonObject
         }
