@@ -57,7 +57,7 @@ android {
         buildConfig = true
     }
 
-    // The service catalog is shared with the iOS app (github.com/Ali-Asadi-Dev/tamdid).
+    // The service catalog is shared with the iOS app (github.com/Ali-Asadi-Dev/tamdid-IOS).
     sourceSets["main"].assets.srcDir("../shared/catalog")
 
     androidResources {

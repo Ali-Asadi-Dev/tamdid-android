@@ -6,7 +6,7 @@
 
 No account, no ads, no tracking. English, Persian, Arabic, Turkish and German, with right-to-left layouts, native digits, the Solar Hijri (Jalali) calendar and the Iranian toman. Built for [Cafe Bazaar](https://cafebazaar.ir) and Google Play.
 
-The iOS version is a separate repository: **[Ali-Asadi-Dev/tamdid](https://github.com/Ali-Asadi-Dev/tamdid)** (SwiftUI).
+The iOS version is a separate repository: **[Ali-Asadi-Dev/tamdid-IOS](https://github.com/Ali-Asadi-Dev/tamdid-IOS)** (SwiftUI).
 
 <p>
   <img src="docs/screenshots/android-en-home.png" width="200" alt="Home: monthly total, upcoming renewals, ending trials">

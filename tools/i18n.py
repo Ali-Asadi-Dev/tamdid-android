@@ -5,7 +5,7 @@
     python3 tools/i18n.py --check  # fail if a string lacks a translation or the XML is out of date
 
 values/strings.xml (English) is the source of resource names. translations.json is the same
-file the iOS app uses (github.com/Ali-Asadi-Dev/tamdid); keep the two copies in sync.
+file the iOS app uses (github.com/Ali-Asadi-Dev/tamdid-IOS); keep the two copies in sync.
 """
 import json
 import pathlib

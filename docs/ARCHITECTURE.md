@@ -12,7 +12,7 @@ app  ──depends on──▶  core (pure Kotlin/JVM)
  └─ ui/                        Compose screens, one ViewModel per screen, AppFormat CompositionLocal
 ```
 
-Key decisions (same as iOS, see the iOS repo's docs/ARCHITECTURE.md for the full reasoning):
+Key decisions (same as iOS, see docs/ARCHITECTURE.md in [tamdid-IOS](https://github.com/Ali-Asadi-Dev/tamdid-IOS) for the full reasoning):
 
 - **Date-only billing** (`LocalDate`), renewals computed from the anchor so month-ends never drift.
 - **Money in minor units** (`Long`); formatting and parsing done by the app, not the platform, and pinned by shared vectors.
